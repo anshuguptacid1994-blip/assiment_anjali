@@ -1,0 +1,4 @@
+- The service uses FastAPI with async SQLAlchemy and PostgreSQL.
+- Grants are stored permanently even when inactive, and status is derived from revocation/expiry.
+- A single active grant per grantee/document pair is enforced at the database and service layers.
+- Known gap: the current implementation focuses on the required API and tests; concurrency handling is not yet hardened beyond the unique constraint.
